@@ -11,8 +11,9 @@ export const clientIdDev = "81fbcf38-230e-421d-b5fd-35ad67e8db7d";
 export const clientIdStag = "7e82c950-e246-4863-b2f3-3f5f2579af7c";
 export const clientIdProdLcog = "7ad80a52-3622-4bbd-ae71-fc5344c525a3";
 export const clientIdProdCG = "ac3385f6-ec21-4037-bae1-bd1270b8dfb3";
+export const clientIdDantest = "40ddd2d0-490e-4eb2-b746-f999238ae1a9";
 
-type AgencyKey = "dev" | "stag" | "prod-lcog" | "prod-cg";
+type AgencyKey = "dev" | "stag" | "prod-lcog" | "prod-cg" | "dantest";
 
 const hostnameToAgency: Record<string, AgencyKey> = {
   localhost: "dev",
@@ -21,6 +22,7 @@ const hostnameToAgency: Record<string, AgencyKey> = {
   "reportphish-staging.lcog-or.gov": "stag",
   "reportphish.lcog-or.gov": "prod-lcog",
   "cg-reportphish.lcog-or.gov": "prod-cg",
+  "dantest-reportphish.lcog-or.gov": "dantest",
 };
 
 const clientIdsByAgency: Record<AgencyKey, string> = {
@@ -28,6 +30,7 @@ const clientIdsByAgency: Record<AgencyKey, string> = {
   stag: clientIdStag,
   "prod-lcog": clientIdProdLcog,
   "prod-cg": clientIdProdCG,
+  dantest: clientIdDantest,
 };
 
 function resolveAgencyKey(): AgencyKey {
